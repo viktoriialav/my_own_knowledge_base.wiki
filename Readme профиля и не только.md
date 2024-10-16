@@ -1,6 +1,6 @@
 ### Источники для оформления README.MD профиля на Github:
 
-- [Шпаргалка](https://gist.github.com/fomvasss/8dd8cd7f88c67a4e3727f9d39224a84c) по Markdown из документации по Github
+- [Шпаргалка](https://docs.github.com/ru/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) по Markdown из документации по Github
 
 - [Профиль на Github](https://github.com/abhisheknaiidu/awesome-github-profile-readme?tab=readme-ov-file) с примерами профилей, статьями и фишками для оформления профиля
 
